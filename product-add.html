@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add Product</title>
+    <link rel="icon" href="assets/+.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Spline+Sans:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <div class="navbar">
+      <div class="nav-left">
+        <h1>Fumart</h1>
+        <p>for seller</p>
+      </div>
+      <img
+        src="assets/profile.png"
+        alt=""
+        width="60px"
+        height="60px"
+        id="nav-right"
+      />
+    </div>
+
+    <div class="container">
+      <div class="sidebar">
+        <div class="list">
+          <ul>
+            <div>
+              <li><img src="assets/dashboard.svg" alt="" />Dashboard</li>
+            </div>
+            <div class="choosed">
+              <li class=""><img src="assets/products.svg" alt="" />Products</li>
+            </div>
+            <div>
+              <li><img src="assets/order.svg" alt="" />Orders</li>
+            </div>
+            <div>
+              <li><img src="assets/settings.svg" alt="" />Settings</li>
+            </div>
+          </ul>
+        </div>
+        <div class="list-bot">
+          <ul>
+            <div>
+              <li><img src="assets/help.svg" alt="" />Help</li>
+            </div>
+            <div class="">
+              <li><img src="assets/feedback.svg" alt="" />Feedback</li>
+            </div>
+          </ul>
+        </div>
+      </div>
+      <div class="content-product">
+        <div class="header-products">
+          <h1 id="header">Add Product</h1>
+        </div>
+        <div class="product-add">
+          <div class="text-addproduct">
+            <div class="form-container">
+              <form>
+                <div class="form-group">
+                  <label>Product Name:</label>
+                  <input type="text" />
+                </div>
+
+                <div class="form-group">
+                  <label>Product Category:</label>
+                  <input type="text" />
+                </div>
+
+                <div class="form-group">
+                  <label>Price:</label>
+                  <input type="number" />
+                </div>
+
+                <div class="form-group">
+                  <label>Desc:</label>
+                  <input type="text" />
+                </div>
+
+                <div class="form-group">
+                  <label>Photo:</label>
+                  <input type="file" />
+                </div>
+
+                <hr />
+
+                <button class="add-btn" type="button">
+                  <a href="index.html">Add Product</a>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script2.js"></script>
+  </body>
+</html>
